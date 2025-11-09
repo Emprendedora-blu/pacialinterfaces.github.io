@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Eventos | Desarrollo de Interfaces 1</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+   
+
+     
+    <header>
+        <ul class="navbar-nav">
+            <li><a aria-current="page" class="nav-link active" href="index.html">Inicio</a></li>
+        </ul>
+        <h1>Organización de Eventos 🗓️</h1>
+        <p>Tu eventos para gestionar tus inscripciones y registrarte  .</p>
+    </header>
+    <main>
+        <section id="filtros">
+            <h2>Filtros y Búsqueda</h2>
+            <div class="control-group">
+                <label for="filtroCategoria">Categoría:</label>
+                <select id="filtroCategoria">
+                    <option value="todos">Todas</option>
+                    <option value="musica">Musica</option>
+                    <option value="teatro">Teatro</option>
+                    <option value="circo">Circo</option>
+                </select>
+            </div>
+        </section>
+
+        <section id="listado-eventos">
+            <h2>Eventos Disponibles</h2>
+            <div id="eventosContainer">
+            </div>
+        </section>
+
+        <section id="mis-inscripciones" aria-live="polite">
+             <h2>Mis Inscripciones:</h2>
+             <div id="inscripcionesContainer">
+                 <p>Aún no te has inscrito en ningún evento.</p>
+                 <button id="btn-registrar">Registrarse</button>
+             </div>
+        </section>
+
+        <section class="bg-dark py-5" id="comprar">
+            <div class="container text-center text-white">
+            <h2 class="fw-bold fs-2 mb-4 text-uppercase text-center">
+                Registrate para comprar
+            </h2>
+
+            <form class="row justify-content-center g-3" novalidate="">
+                <div class="col-auto">
+                <button type="button" class="btn btn-danger btn-lg px-5"  onclick="location.href='registro.html'">Registrate</button>
+                </div>
+            </form>
+            </div>
+        </section>            
+
+
+    </main>
+
+    <footer>
+        <p> <hr>© 2025 Desarrollo de Interfaces.</p>
+    </footer>
+
+
+    <script src="js/script.js"></script> 
+</body>
+</html>

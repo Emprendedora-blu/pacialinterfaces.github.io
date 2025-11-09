@@ -1,0 +1,110 @@
+:root {
+    --color-primario: #24a704;
+    --color-fondo: #f4f7f9;
+    --color-texto: #333;
+    --contraste-alto: #1a1a1a;
+}
+
+
+
+header {
+  background-color: var(--color-primario);
+  color: white;
+  width: 100%; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px;
+}
+
+
+
+.navbar-nav {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+.navbar-nav li a {
+  color: #c61c1c;
+}
+
+
+
+.container {
+    background: #ffffffb5;
+    padding: 50px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 100px;
+}
+
+legend {
+    font-weight: bold;
+    color: #28a745;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="password"] {
+    width: calc(100% - 22px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #512e2e;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #241e7e;
+}
+
+.btn-registrar {
+    background-color: #3028cf;
+    color: #fff;
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+    }
+
+
+#mensaje {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.hidden {
+    display: none;
+}
